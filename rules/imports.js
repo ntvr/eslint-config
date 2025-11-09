@@ -1,6 +1,5 @@
-module.exports = {
+const importsConfig = {
 	rules: {
-		// https://github.com/import-js/eslint-plugin-import/blob/main/docs/rules/order.md
 		'import/order': [
 			'error',
 			{
@@ -21,7 +20,6 @@ module.exports = {
 			},
 		],
 
-		// https://github.com/import-js/eslint-plugin-import/blob/main/docs/rules/no-extraneous-dependencies.md
 		'import/no-extraneous-dependencies': [
 			'error',
 			{
@@ -30,3 +28,5 @@ module.exports = {
 		],
 	},
 };
+
+module.exports = { importsConfig };
