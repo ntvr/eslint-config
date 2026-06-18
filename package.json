@@ -6,10 +6,10 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/milianriedel/eslint-config.git"
+		"url": "git+https://github.com/ntvr/eslint-config.git"
 	},
 	"bugs": {
-		"url": "https://github.com/milianriedel/eslint-config/issues"
+		"url": "https://github.com/ntvr/eslint-config/issues"
 	},
 	"main": "eslint.config.js",
 	"files": [

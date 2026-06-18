@@ -1,7 +1,5 @@
 const stylesConfig = {
-	rules: {
-		'no-console': 'warn',
-	},
+	rules: {},
 };
 
 module.exports = { stylesConfig };
