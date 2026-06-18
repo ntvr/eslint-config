@@ -1,6 +1,7 @@
-module.exports = {
+const errorsConfig = {
 	rules: {
-		// https://eslint.org/docs/rules/no-console
 		'no-console': 'warn',
 	},
 };
+
+module.exports = { errorsConfig };

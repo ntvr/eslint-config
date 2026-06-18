@@ -1,3 +1,1 @@
-const eslintrc = require('./.eslintrc');
-
-module.exports = eslintrc;
+module.exports = require('./eslint.config.js');
