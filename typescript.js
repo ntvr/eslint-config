@@ -1,6 +1,7 @@
 const js = require('@eslint/js');
 const globals = require('globals');
 
+const airbnbBestPractices = require('eslint-config-airbnb-base/rules/best-practices');
 const reactPlugin = require('eslint-plugin-react');
 const reactHooksPlugin = require('eslint-plugin-react-hooks');
 const importPlugin = require('eslint-plugin-import');
@@ -81,7 +82,13 @@ configs.push({
 			warnOnDuplicates: true
 		}],
 		'react/no-deprecated': 'error',
-		'no-param-reassign': ['error', { props: true, ignorePropertyModificationsFor: ['state'] }],
+		'no-param-reassign': ['error', {
+			...airbnbBestPractices.rules['no-param-reassign'][1],
+			ignorePropertyModificationsFor: [
+				...airbnbBestPractices.rules['no-param-reassign'][1].ignorePropertyModificationsFor,
+				'state',
+			],
+		}],
 	},
 });
 
